@@ -38,7 +38,7 @@ above stock (about eight cups of it) and onions, as well as:
  - 2 or 3 bay leaves
  - ground pepper
  - 1 cup white vermouth e.g. Noilly Prat
- - 1 splash cognac e.g. Meukow VS
+ - (optional) 1 splash cognac e.g. Meukow VS
 
 ## Instructions
 
@@ -60,7 +60,8 @@ above stock (about eight cups of it) and onions, as well as:
     smooth paste, and then add the remainder.
 
  7. Add some vermouth and more bay leaves. Simmer for thirty minutes. Add a
-    bit of cognac. Simmer for ten to fifteen minutes.
+    bit of cognac if it tastes like it needs it. Simmer for ten to fifteen
+    minutes (or more if guests are delayed.)
 
  8. Serve with bread and a pile of grated gruyere; alternatively, serve it
     gratinéed.

@@ -3,31 +3,18 @@
 ## Ingredients
 
  - 1 block silken tofu, cut and salted
-
  - ~¼ cup douchi
-
  - 2 tbsp shaoxing wine
-
  - water
-
  - pinch sugar
-
  - ¼ tsp white pepper, ground
-
  - 1 tsp ground green szechuan peppercorns
-
  - ~1 tbsp chinese red pepper, medium coarse
-
  - 2 tsp light soy sauce
-
  - 2 tbsp minced ginger
-
  - 1 to 2 tbsp scallion plus more to garnish
-
  - drizzle sesame oil
-
  - black sesame seeds
-
  - cooked rice to accompany
 
 ## Instructions
