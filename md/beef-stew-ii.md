@@ -32,9 +32,9 @@
     mushrooms. ensure the potato especially is bite size (no need to peel)
 
  3. in a dutch oven, cook off the onions and garlic in olive oil until just
-    browning with salt and herbs
+    browning with salt and herbs, peppercorns, and juniper
 
- 4. add doubanjiant, BTB, tomato paste and cook off
+ 4. add doubanjiang, BTB, tomato paste and cook off
 
  5. careful not to burn anything, add worch, soy sauce, and fish sauce
 
